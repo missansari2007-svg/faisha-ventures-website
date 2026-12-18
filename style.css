@@ -9,3 +9,11 @@
     background-position: center;
     background-repeat: no-repeat;
 }
+
+.site-logo {
+    height: 60px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    display: block;
+}
